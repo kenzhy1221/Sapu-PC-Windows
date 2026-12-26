@@ -14,7 +14,6 @@
 - [Cara menggunakan](#cara-menggunakan)
 - [Uninstall](#uninstall)
 - [Masalah umum](#masalah-umum)
-- [Build dari kode sumber](#build-dari-kode-sumber)
 
 ## Kebutuhan
 - Windows 10 atau 11 (64-bit)
