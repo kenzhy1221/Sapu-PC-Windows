@@ -109,8 +109,6 @@ Pilih drive lalu klik **Mulai**. Hanya **ruang kosong** yang ditimpa, file yang 
 
 Atur mode gelap, Recycle Bin, dan umur minimum file sementara. Klik **Simpan**, lalu buka ulang aplikasi.
 
-### Tentang
-![Tentang](docs/tentang.png)
 
 ## Uninstall
 Aktifkan kembali dulu program startup yang Anda nonaktifkan lewat Sapu PC. Setelah itu buka **Settings > Apps > Installed apps > Sapu PC > Uninstall**. Pengaturan dan cadangan registry tetap ada di `%APPDATA%\SapuPC`.
@@ -124,13 +122,6 @@ Aktifkan kembali dulu program startup yang Anda nonaktifkan lewat Sapu PC. Setel
 | Tampilan terlalu besar | Periksa skala di **Settings > System > Display** |
 
 Menemukan bug? Buat laporan di tab **Issues** beserta tangkapan layarnya.
-
-## Build dari kode sumber
-```
-pip install -r requirements.txt
-python sapu_pc.py
-```
-Installer dibuat otomatis oleh GitHub Actions (`.github/workflows/build.yml`) setiap ada push ke `main`, lalu diterbitkan ke Releases.
 
 ## Catatan penggunaan
 Aplikasi ini digunakan untuk kalangan sendiri dan tidak dikomersilkan. Silakan gunakan dengan bijak.
