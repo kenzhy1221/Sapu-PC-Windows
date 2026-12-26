@@ -6,7 +6,7 @@
 
 ![Ringkasan](docs/ringkasan.png)
 
-*Semua tangkapan layar memakai data contoh dan diambil dari lingkungan pengembangan, jadi tampilan di Windows bisa sedikit berbeda.*
+*Semua tangkapan layar memakai data contoh dan diambil dari lingkungan pengembangan, jadi tampilan di Windows anda bisa sediki berbeda dari yang aslinya yah.*
 
 ## Daftar isi
 - [Kebutuhan](#kebutuhan)
