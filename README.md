@@ -24,7 +24,7 @@
 Bahasa program yang saya gunakan dalam aplikasi ini menggunakan bahasa python, Python **tidak perlu** dipasang jika memakai installer.
 
 ## Cara install
-1. Buka [halaman Releases](https://github.com/polibedahkwaingga-bot/SapuPC/releases).
+1. Buka [halaman Releases](https://github.com/kenzhy1221/Sapu-PC-Windows/releases).
 2. Unduh **SapuPC-Setup.exe**.
 3. Jalankan file tersebut. Installer belum bertanda tangan digital, sehingga Windows SmartScreen bisa memberi peringatan. Jika file diunduh dari halaman resmi di atas, klik **More info > Run anyway**.
 4. Pilih pemasangan untuk semua pengguna atau hanya Anda, jika ditanya.
