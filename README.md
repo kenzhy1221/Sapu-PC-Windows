@@ -1,12 +1,12 @@
 <p align="center"><img src="assets/logo.png" width="140" alt="Logo Sapu PC"></p>
-<h1 align="center">Sapu PC</h1>
-<p align="center">Aplikasi pembersih dan perawatan PC Windows · Versi <b>Beta</b> · oleh <b>Jany Loji</b></p>
+<h1 align="center">Sapu PC Windows</h1>
+<p align="center">Aplikasi pembersih dan perawatan PC Windows · Versi <b>Beta (Ujicoba) </b> · oleh <b>Jany Loji</b></p>
 
 > Aplikasi ini masih Beta. Buat titik System Restore dan cadangkan data penting sebelum memakai fitur yang menghapus atau mengubah sesuatu.
 
 ![Ringkasan](docs/ringkasan.png)
 
-*Semua tangkapan layar memakai data contoh dan diambil dari lingkungan pengembangan, jadi tampilan di Windows anda bisa sediki berbeda dari yang aslinya yah.*
+*Semua tangkapan layar memakai data contoh dan diambil dari lingkungan pengembangan (project ini di testing di Linux mint), jadi tampilan di Windows anda bisa sediki berbeda dari yang aslinya yah.*
 
 ## Daftar isi
 - [Kebutuhan](#kebutuhan)
@@ -21,7 +21,7 @@
 - `winget` untuk halaman Pembaruan
 - Hak administrator untuk sebagian fitur
 
-Python **tidak perlu** dipasang jika memakai installer.
+Bahasa program yang saya gunakan dalam aplikasi ini menggunakan bahasa python, Python **tidak perlu** dipasang jika memakai installer.
 
 ## Cara install
 1. Buka [halaman Releases](https://github.com/polibedahkwaingga-bot/SapuPC/releases).
